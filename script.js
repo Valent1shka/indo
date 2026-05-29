@@ -66,7 +66,7 @@ function startHeartAnimation() {
 function createHeartParticle(targetX, targetY, centerX, centerY, isBorder) {
     const span = document.createElement('span');
     span.className = 'heart-text';
-    span.textContent = 'Ell';
+    span.textContent = 'Evelina';
     heartSpace.appendChild(span);
 
     const startX = centerX + (Math.random() - 0.5) * 20;
